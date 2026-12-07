@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مصعب مستو | مونتاج وموشن غرافيك وأنيميشن</title>
+<meta name="description" content="مصعب مستو: مونتاج على Premiere Pro، موشن غرافيك على After Effects، أنيميشن على Moho، وفيديو بالذكاء الصناعي. 20 سنة خبرة بالمجال و3 سنين بالذكاء الصناعي.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #eceff6;
+    --ink: #161a33;
+    --muted: #5b6182;
+    --line: #cfd4e6;
+    --premiere: #4b3fd1;
+    --ae: #2b6fe0;
+    --moho: #0f9d84;
+    --ai: #f0573a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #12152b; --ink: #eef0fb; --muted: #a3a9cc; --line: #2c3158; }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Readex Pro", "Segoe UI", Tahoma, Arial, sans-serif;
+    line-height: 1.8;
+  }
+  main { max-width: 860px; margin: 0 auto; padding: 56px 22px 40px; }
+  h1 { font-size: clamp(2.4rem, 8vw, 4.2rem); line-height: 1.15; margin: 0 0 12px; font-weight: 700; }
+  .role { font-size: clamp(1.1rem, 3.4vw, 1.5rem); margin: 0; font-weight: 300; }
+  .en { direction: ltr; text-align: right; color: var(--muted); margin: 6px 0 0; font-size: .95rem; }
+
+  /* the timeline */
+  .years { margin: 18px 0 0; font-size: 1.05rem; }
+  .years b { font-size: 1.5rem; color: var(--ai); }
+  .years span { color: var(--muted); margin: 0 6px; }
+  .timeline { direction: ltr; position: relative; margin: 52px 0 12px; padding: 14px 0 6px; }
+  .ruler { display: flex; justify-content: space-between; color: var(--muted); font-size: .75rem; border-bottom: 1px solid var(--line); padding-bottom: 6px; margin-bottom: 14px; font-variant-numeric: tabular-nums; }
+  .track { position: relative; height: 54px; margin-bottom: 8px; border-radius: 6px; background: color-mix(in srgb, var(--line) 35%, transparent); }
+  .clip {
+    position: absolute; top: 4px; bottom: 4px;
+    left: var(--s); width: var(--w);
+    border-radius: 5px; background: var(--c); color: #fff;
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    padding: 0 12px; overflow: hidden; white-space: nowrap;
+  }
+  .clip b { font-weight: 600; font-size: .95rem; }
+  .clip span { direction: rtl; font-size: .8rem; opacity: .9; }
+  .playhead {
+    position: absolute; top: 0; bottom: 0; left: 0; width: 2px; background: var(--ai);
+    animation: scrub 2.6s cubic-bezier(.5, 0, .2, 1) forwards;
+  }
+  .playhead::before { content: ""; position: absolute; top: 0; left: -6px; border: 7px solid transparent; border-top-color: var(--ai); border-bottom: 0; }
+  @keyframes scrub { to { left: 85%; } }
+  .timeline-note { margin: 0; color: var(--muted); font-size: .9rem; }
+
+  section { margin-top: 64px; }
+  h2 { font-size: 1.5rem; margin: 0 0 18px; }
+  dl { margin: 0; }
+  .item { display: grid; grid-template-columns: 11rem 1fr; gap: 6px 24px; padding: 18px 0; border-top: 1px solid var(--line); }
+  .item:last-child { border-bottom: 1px solid var(--line); }
+  dt { font-weight: 600; }
+  dt small { display: block; direction: ltr; text-align: right; font-weight: 300; color: var(--muted); }
+  dd { margin: 0; color: var(--muted); }
+  .item.new dt { color: var(--ai); }
+
+  .contact a { display: inline-block; margin: 0 0 10px 14px; padding: 8px 18px; border: 1.5px solid var(--ink); border-radius: 999px; color: var(--ink); text-decoration: none; font-weight: 600; transition: background .15s, color .15s; }
+  .contact a:hover { background: var(--ink); color: var(--bg); }
+  a:focus-visible { outline: 3px solid var(--ai); outline-offset: 3px; }
+  .dm { margin: 0 0 18px; color: var(--muted); }
+  footer { margin-top: 56px; color: var(--muted); font-size: .85rem; }
+
+  @media (max-width: 560px) {
+    .item { grid-template-columns: 1fr; }
+    .clip span { font-size: .7rem; }
+    .clip.short span { display: none; }
+    .clip.short { justify-content: center; padding: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .playhead { animation: none; left: 85%; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>مصعب مستو</h1>
+    <p class="role">مونتير، ومصمم موشن غرافيك، ومحرّك أنيميشن</p>
+    <p class="en">Video Editor · Motion Graphics Designer · 2D Animator · AI Video Creator</p>
+    <p class="years"><b>20</b> سنة خبرة بالمجال <span>·</span> <b>3</b> سنين بالذكاء الصناعي</p>
+  </header>
+
+  <div class="timeline" role="img" aria-label="خط زمني: 20 سنة بالمجال بين مونتاج وموشن غرافيك وأنيميشن، وآخر 3 سنين منها بالذكاء الصناعي">
+    <div class="ruler" aria-hidden="true"><span>قبل 20 سنة</span><span>15</span><span>10</span><span>5</span><span>الآن</span></div>
+    <div class="track"><div class="clip" style="--s:0%;--w:100%;--c:var(--premiere)"><b>20 سنة</b><span>مونتاج · موشن غرافيك · أنيميشن</span></div></div>
+    <div class="track"><div class="clip short" style="--s:85%;--w:15%;--c:var(--ai)"><b>AI</b><span>3 سنين</span></div></div>
+    <div class="playhead" aria-hidden="true"></div>
+  </div>
+  <p class="timeline-note">عشرين سنة بالمونتاج والموشن غرافيك والأنيميشن، وآخر ثلاث سنين أضفت الذكاء الصناعي.</p>
+
+  <section>
+    <h2>شو بعمل</h2>
+    <dl>
+      <div class="item">
+        <dt>مونتاج فيديو<small>Video Editing</small></dt>
+        <dd>أكتر من 20 سنة مونتاج، ومن أدواتي Premiere Pro: ترتيب اللقطات، الإيقاع، الصوت، وتسليم الفيديو جاهز للنشر.</dd>
+      </div>
+      <div class="item">
+        <dt>موشن غرافيك<small>Motion Graphics</small></dt>
+        <dd>مشاريع موشن غرافيك على After Effects منذ سنين طويلة: عناوين، انتقالات، وفيديوهات تشرح الفكرة بالحركة.</dd>
+      </div>
+      <div class="item">
+        <dt>أنيميشن ثنائي الأبعاد<small>2D Animation</small></dt>
+        <dd>تحريك الشخصيات على Moho، من الحركة الأولى لحد المشهد الكامل.</dd>
+      </div>
+      <div class="item new">
+        <dt>فيديو بالذكاء الصناعي<small>AI Video</small></dt>
+        <dd>3 سنين خبرة: أنيميشن وفيديوهات بالذكاء الصناعي، من الفكرة لحد الفيديو النهائي.</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="contact">
+    <h2>شغلي وتواصل</h2>
+    <p class="dm">أنزّل شغلي على انستغرام، ومنه وعلى واتساب بتقدر تتواصل معي.</p>
+    <!-- بدّل الروابط التالية ببياناتك -->
+    <a href="https://instagram.com/YOURUSERNAME">شوف شغلي على انستغرام</a>
+    <a href="https://wa.me/YOURNUMBER">كلمني على واتساب</a>
+  </section>
+
+  <footer>© مصعب مستو</footer>
+</main>
+</body>
+</html>
